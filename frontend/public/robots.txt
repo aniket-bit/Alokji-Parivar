@@ -1,0 +1,20 @@
+# Alok Ji Parivar — robots.txt
+# Public website content is available for crawling.
+# Keep CSS, JavaScript, images and other rendering resources crawlable.
+
+User-agent: *
+Allow: /
+
+# Private / app surfaces — no SEO value
+Disallow: /admin
+Disallow: /crm
+Disallow: /api/
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /guest
+Disallow: /payments
+Disallow: /bookings
+
+Sitemap: https://alokjiparivar.com/sitemap.xml

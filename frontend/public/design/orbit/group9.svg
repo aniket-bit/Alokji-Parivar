@@ -1,0 +1,10 @@
+<svg width="90" height="50" viewBox="0 0 90 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path opacity="0.18" d="M45 25C61.6667 13.3333 78.3333 18.3333 90 35" stroke="#C084FC" stroke-width="5" stroke-linecap="round"/>
+<path opacity="0.95" d="M45 25C61.6667 13.3333 78.3333 18.3333 90 35" stroke="#E9D5FF" stroke-width="1.16667" stroke-linecap="round"/>
+<path opacity="0.16" d="M45 25C60 8.33333 75 3.33333 85 0" stroke="#C084FC" stroke-width="4.16667" stroke-linecap="round"/>
+<path opacity="0.85" d="M45 25C60 8.33333 75 3.33333 85 0" stroke="#E9D5FF" stroke-linecap="round"/>
+<path opacity="0.18" d="M45 25C28.3333 36.6667 11.6667 31.6667 0 15" stroke="#C084FC" stroke-width="5" stroke-linecap="round"/>
+<path opacity="0.95" d="M45 25C28.3333 36.6667 11.6667 31.6667 0 15" stroke="#E9D5FF" stroke-width="1.16667" stroke-linecap="round"/>
+<path opacity="0.16" d="M45 25C30 41.6667 15 46.6667 5 50" stroke="#C084FC" stroke-width="4.16667" stroke-linecap="round"/>
+<path opacity="0.85" d="M45 25C30 41.6667 15 46.6667 5 50" stroke="#E9D5FF" stroke-linecap="round"/>
+</svg>

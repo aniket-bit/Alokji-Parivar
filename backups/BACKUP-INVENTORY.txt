@@ -1,0 +1,15 @@
+Alokji Parivar backup inventory
+
+This repository contains:
+- Complete Git bundle: astroalok-2026-08-10-b676eed-20261017T033236Z.bundle
+- Complete project ZIP: astroalok-project-20261114T174332Z.zip
+- Sanitized complete workdir archive: astroalok-workdir-2026-08-10-b676eed-20261017T033236Z-sanitized.tar.gz
+- Restore instructions: RESTORE-20261017T033236Z.txt
+- Frontend pre-restore archive: frontend-before-restore-20261231.tar.gz
+- Frontend recovered archive 20261211: frontend-recovered-20261211.tar.gz
+- Frontend recovered archive 20261230: frontend-recovered-20261230.tar.gz
+- Frontend Docker/source backup: frontend-20261230-build/
+
+The original workdir archive was not uploaded because it contained live server .env and credential files.
+For the sanitized workdir archive, live environment files and secret-reference files were removed.
+Environment example/template files were retained.

@@ -1,0 +1,12 @@
+Astro Alok local backup
+Created: 20261017T033236Z (UTC)
+Branch: 2026-08-10
+Commit: b676eed4af97838dc084e8ff6dc68961b32d0478
+Bundle: astroalok-2026-08-10-b676eed-20261017T033236Z.bundle
+Workdir: astroalok-workdir-2026-08-10-b676eed-20261017T033236Z.tar.gz
+
+Restore git from bundle:
+  git clone astroalok-2026-08-10-b676eed-20261017T033236Z.bundle astro-platform-restored
+
+Restore workdir tarball (no .git):
+  mkdir restored && tar -xzf astroalok-workdir-2026-08-10-b676eed-20261017T033236Z.tar.gz -C restored
